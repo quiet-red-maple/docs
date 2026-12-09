@@ -49,6 +49,7 @@
   
 - Node
   - [node基础架构](pages/Node/node基础架构.md)
+  - [包管理](pages/Node/包管理.md)
 
 - Typescript
 
