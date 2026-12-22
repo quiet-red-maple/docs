@@ -119,6 +119,7 @@
   
 - Agent
   - [agent起步](pages/Agent/起步.md)
+  - [RAG知识库](pages/Agent/RAG知识库.md)
 
 - 优秀文章收录
   - [js相关优秀文章](pages/Article/js相关.md)
